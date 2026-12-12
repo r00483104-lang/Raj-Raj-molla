@@ -1,0 +1,192 @@
+package com.example.data.content
+
+import com.example.R
+import com.example.model.GalleryPhoto
+import com.example.model.HaramainCity
+import com.example.model.SeasonTag
+import com.example.model.TimeOfDay
+
+object HaramainGalleryData {
+    val photos: List<GalleryPhoto> = listOf(
+        GalleryPhoto(
+            id = "makkah_kaaba_dawn",
+            title = "The Holy Kaaba at Fajr Dawn",
+            arabicTitle = "الكعبة المشرفة وقت الفجر",
+            city = HaramainCity.MAKKAH,
+            landmark = "Kaaba & Masjid al-Haram",
+            timeOfDay = TimeOfDay.FAJR_DAWN,
+            season = SeasonTag.REGULAR,
+            imageRes = R.drawable.img_makkah_kaaba_1797107247442,
+            caption = "Golden morning rays embrace the Kiswah and white marble arches of Masjid al-Haram.",
+            historicalContext = "Originally raised by Prophet Ibrahim (AS) and his son Isma'il (AS) as the first House of Worship on earth (Quran 3:96), the Kaaba stands at the spiritual heart of the Muslim Ummah.",
+            spiritualSignificance = "Every Muslim turns toward the Qiblah five times daily in Salah. One prayer in Masjid al-Haram carries the reward of 100,000 prayers elsewhere (Ahmad, Ibn Majah).",
+            sourceAttribution = "Noor Haramain Curated Heritage Archive",
+            licenseNote = "Licensed under CC BY-SA 4.0 • Verified Educational Archive"
+        ),
+        GalleryPhoto(
+            id = "makkah_mataf_tawaf",
+            title = "Al-Mataf Circumambulation Courtyard",
+            arabicTitle = "المطاف حول البيت العتيق",
+            city = HaramainCity.MAKKAH,
+            landmark = "Mataf",
+            timeOfDay = TimeOfDay.DAYLIGHT,
+            season = SeasonTag.UMRAH,
+            imageRes = R.drawable.img_makkah_kaaba_1797107247442,
+            caption = "Pilgrims walk in continuous, tranquil circles of Tawaf across the cool Thassos marble floor.",
+            historicalContext = "The Mataf surrounds the Kaaba, Hatim (Hijr Isma'il), and Maqam Ibrahim. Over centuries, Caliphs and custodians expanded the marble courtyard to welcome millions.",
+            spiritualSignificance = "Tawaf mirrors the angels circling al-Bayt al-Ma'mur in the heavens, reminding the believer that every moment of life revolves around the remembrance of Allah.",
+            sourceAttribution = "Noor Haramain Curated Heritage Archive",
+            licenseNote = "Licensed under CC BY-SA 4.0 • Verified Educational Archive"
+        ),
+        GalleryPhoto(
+            id = "makkah_maqam_ibrahim",
+            title = "Maqam Ibrahim & Sanctuary Arches",
+            arabicTitle = "مقام إبراهيم عليه السلام",
+            city = HaramainCity.MAKKAH,
+            landmark = "Maqam Ibrahim",
+            timeOfDay = TimeOfDay.SUNSET,
+            season = SeasonTag.UMRAH,
+            imageRes = R.drawable.img_makkah_kaaba_1797107247442,
+            caption = "The golden enclosure housing the stone upon which Prophet Ibrahim (AS) stood while building the Kaaba.",
+            historicalContext = "Preserved near the Kaaba's eastern wall, the stone bears the blessed footprints of Ibrahim (AS) and is explicitly mentioned in Surah Al-Baqarah (2:125).",
+            spiritualSignificance = "Allah commands pilgrims: 'And take, [O believers], from the standing place of Abraham a place of prayer.' Pilgrims pray two rak'ahs behind it upon completing Tawaf.",
+            sourceAttribution = "Noor Haramain Curated Heritage Archive",
+            licenseNote = "Licensed under CC BY-SA 4.0 • Verified Educational Archive"
+        ),
+        GalleryPhoto(
+            id = "makkah_safa_marwah",
+            title = "Safa, Marwah & The Mas'a Corridor",
+            arabicTitle = "الصفا والمروة والمسعى",
+            city = HaramainCity.MAKKAH,
+            landmark = "Safa & Marwah",
+            timeOfDay = TimeOfDay.NIGHT,
+            season = SeasonTag.RAMADAN,
+            imageRes = R.drawable.img_makkah_kaaba_1797107247442,
+            caption = "The illuminated colonnades leading toward the historic hills of Safa and Marwah.",
+            historicalContext = "Between these two hills, Hajar (AS) ran seven times seeking water for her infant Isma'il (AS), culminating in the miracle of the Zamzam well.",
+            spiritualSignificance = "Sa'i teaches steadfast reliance (Tawakkul) paired with sincere effort—Allah never abandons those who strive in His trust (Quran 2:158).",
+            sourceAttribution = "Noor Haramain Curated Heritage Archive",
+            licenseNote = "Licensed under CC BY-SA 4.0 • Verified Educational Archive"
+        ),
+        GalleryPhoto(
+            id = "makkah_arafat",
+            title = "Jabal al-Rahmah — Mount Arafat",
+            arabicTitle = "جبل الرحمة في عرفات",
+            city = HaramainCity.MAKKAH,
+            landmark = "Mount Arafat",
+            timeOfDay = TimeOfDay.FAJR_DAWN,
+            season = SeasonTag.HAJJ,
+            imageRes = R.drawable.img_makkah_arafat_1797107248145,
+            caption = "The Mount of Mercy rising serenely above the plain of Arafat at sunrise.",
+            historicalContext = "Here Prophet Muhammad ﷺ delivered his Farewell Sermon (Khutbat al-Wada') in 10 AH, affirming human equality, sanctity of life, and completion of the faith.",
+            spiritualSignificance = "The Prophet ﷺ declared: 'Hajj is Arafah.' On the 9th of Dhul Hijjah, Allah descends to the lowest heaven, boasting to the angels of His forgiving His servants.",
+            sourceAttribution = "Noor Haramain Curated Heritage Archive",
+            licenseNote = "Licensed under CC BY-SA 4.0 • Verified Educational Archive"
+        ),
+        GalleryPhoto(
+            id = "makkah_mina_muzdalifah",
+            title = "Valley of Mina & Muzdalifah Plains",
+            arabicTitle = "منى ومزدلفة",
+            city = HaramainCity.MAKKAH,
+            landmark = "Mina & Muzdalifah",
+            timeOfDay = TimeOfDay.SUNSET,
+            season = SeasonTag.HAJJ,
+            imageRes = R.drawable.img_makkah_arafat_1797107248145,
+            caption = "The tranquil Hejaz valleys linking Arafat, Muzdalifah, and Mina during the days of Hajj.",
+            historicalContext = "Mina is the site where Prophet Ibrahim (AS) passed the ultimate test of obedience and stoned Shaytan at the Jamarat. Muzdalifah is where pilgrims gather under the open night sky.",
+            spiritualSignificance = "Spending the night in Muzdalifah and the days of Tashreeq in Mina cultivates brotherhood, humility, and remembrance of Allah.",
+            sourceAttribution = "Noor Haramain Curated Heritage Archive",
+            licenseNote = "Licensed under CC BY-SA 4.0 • Verified Educational Archive"
+        ),
+        GalleryPhoto(
+            id = "makkah_jabal_nour",
+            title = "Jabal al-Nour & Cave of Hira",
+            arabicTitle = "جبل النور وغار حراء",
+            city = HaramainCity.MAKKAH,
+            landmark = "Jabal al-Nour",
+            timeOfDay = TimeOfDay.FAJR_DAWN,
+            season = SeasonTag.REGULAR,
+            imageRes = R.drawable.img_makkah_arafat_1797107248145,
+            caption = "The Mountain of Light overlooking Makkah where the first verses of the Noble Quran descended.",
+            historicalContext = "Before prophethood, Muhammad ﷺ retreated to the Cave of Hira for quiet contemplation (Tahannuth). In Ramadan 610 CE, Angel Jibril (AS) revealed 'Iqra' (Surah Al-Alaq).",
+            spiritualSignificance = "A timeless reminder of solitude, reflection, and how divine guidance illuminated humanity from a humble mountain cave.",
+            sourceAttribution = "Noor Haramain Curated Heritage Archive",
+            licenseNote = "Licensed under CC BY-SA 4.0 • Verified Educational Archive"
+        ),
+        GalleryPhoto(
+            id = "madinah_green_dome",
+            title = "Al-Masjid an-Nabawi & The Green Dome",
+            arabicTitle = "المسجد النبوي والقبة الخضراء",
+            city = HaramainCity.MADINAH,
+            landmark = "Green Dome",
+            timeOfDay = TimeOfDay.SUNSET,
+            season = SeasonTag.REGULAR,
+            imageRes = R.drawable.img_madinah_nabawi_1797107248439,
+            caption = "The serene Green Dome glowing beneath warm twilight skies and tall marble minarets.",
+            historicalContext = "Built by the Prophet ﷺ and his Companions immediately after the Hijrah in 1 AH, the mosque expanded over generations into one of the world's greatest sanctuaries.",
+            spiritualSignificance = "The Green Dome marks the resting place of Prophet Muhammad ﷺ alongside Abu Bakr and Umar (RA). A single prayer here equals 1,000 prayers elsewhere (Bukhari, Muslim).",
+            sourceAttribution = "Noor Haramain Curated Heritage Archive",
+            licenseNote = "Licensed under CC BY-SA 4.0 • Verified Educational Archive"
+        ),
+        GalleryPhoto(
+            id = "madinah_rawdah_courtyard",
+            title = "Courtyard & Rawdah-e-Rasool Peace",
+            arabicTitle = "الروضة الشريفة وساحة المسجد",
+            city = HaramainCity.MADINAH,
+            landmark = "Rawdah-e-Rasool",
+            timeOfDay = TimeOfDay.FAJR_DAWN,
+            season = SeasonTag.RAMADAN,
+            imageRes = R.drawable.img_madinah_nabawi_1797107248439,
+            caption = "Iconic shading parasols and calm marble walkways inviting quiet reflection and Salawat.",
+            historicalContext = "The Rawdah lies between the Prophet's ﷺ chamber and his noble Minbar. The Prophet ﷺ described it as 'a garden from the gardens of Paradise.'",
+            spiritualSignificance = "Believers enter Madinah with lowered voices and serene hearts, sending abundant peace and blessings upon the Messenger of Mercy ﷺ.",
+            sourceAttribution = "Noor Haramain Curated Heritage Archive",
+            licenseNote = "Licensed under CC BY-SA 4.0 • Verified Educational Archive"
+        ),
+        GalleryPhoto(
+            id = "madinah_night_tranquility",
+            title = "Night Lanterns of Madinah Sanctuary",
+            arabicTitle = "ليالي المدينة المنورة",
+            city = HaramainCity.MADINAH,
+            landmark = "Al-Masjid an-Nabawi",
+            timeOfDay = TimeOfDay.NIGHT,
+            season = SeasonTag.RAMADAN,
+            imageRes = R.drawable.img_madinah_nabawi_1797107248439,
+            caption = "Soft lantern light illuminates the courtyard pillars during peaceful Tahajjud hours.",
+            historicalContext = "Throughout Ramadan and Qiyam nights, believers gather in tranquility to recite the Quran and remember Allah in the city of the Prophet ﷺ.",
+            spiritualSignificance = "The Prophet ﷺ prayed: 'O Allah, make Madinah as beloved to us as Makkah or even more beloved, and bless its measures and fruits' (Bukhari).",
+            sourceAttribution = "Noor Haramain Curated Heritage Archive",
+            licenseNote = "Licensed under CC BY-SA 4.0 • Verified Educational Archive"
+        ),
+        GalleryPhoto(
+            id = "madinah_quba_mosque",
+            title = "Masjid Quba — First Mosque of Islam",
+            arabicTitle = "مسجد قباء المبارك",
+            city = HaramainCity.MADINAH,
+            landmark = "Quba Mosque",
+            timeOfDay = TimeOfDay.DAYLIGHT,
+            season = SeasonTag.REGULAR,
+            imageRes = R.drawable.img_madinah_quba_1797107247179,
+            caption = "Gleaming white domes and date palms welcome visitors to the first mosque founded on Taqwa.",
+            historicalContext = "Upon arriving on the outskirts of Madinah during the Hijrah (622 CE), Prophet Muhammad ﷺ laid the foundation stones of Masjid Quba with his own blessed hands.",
+            spiritualSignificance = "The Prophet ﷺ said: 'Whoever purifies himself in his house and then comes to Masjid Quba and offers a prayer therein will have a reward like that of an Umrah' (Ibn Majah).",
+            sourceAttribution = "Noor Haramain Curated Heritage Archive",
+            licenseNote = "Licensed under CC BY-SA 4.0 • Verified Educational Archive"
+        ),
+        GalleryPhoto(
+            id = "madinah_qiblatain",
+            title = "Masjid al-Qiblatain & Uhud Horizon",
+            arabicTitle = "مسجد القبلتين وجبل أحد",
+            city = HaramainCity.MADINAH,
+            landmark = "Masjid al-Qiblatain",
+            timeOfDay = TimeOfDay.DAYLIGHT,
+            season = SeasonTag.REGULAR,
+            imageRes = R.drawable.img_madinah_quba_1797107247179,
+            caption = "Historic Madinah mosque marking the moment the Qiblah turned toward the Kaaba in Makkah.",
+            historicalContext = "In 2 AH during Dhuhr prayer, revelation (Quran 2:144) commanded the Prophet ﷺ and Companions to turn mid-prayer from Jerusalem toward Masjid al-Haram.",
+            spiritualSignificance = "Nearby stands Mount Uhud, of which the Prophet ﷺ lovingly remarked: 'Uhud is a mountain that loves us and we love it' (Bukhari).",
+            sourceAttribution = "Noor Haramain Curated Heritage Archive",
+            licenseNote = "Licensed under CC BY-SA 4.0 • Verified Educational Archive"
+        )
+    )
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Noor Haramain",
+  "description": "Sacred Makkah & Madinah heritage gallery, Deeni Talim, Sunnah Tarika, Al-Quran with Urdu & Arabic learning, and Multi-Mode Hijri Calendar with Prayer & Qibla utilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
